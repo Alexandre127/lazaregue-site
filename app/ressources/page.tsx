@@ -34,16 +34,7 @@ const JSON_LD = {
     url: "https://lazaregue-avocats.fr",
   },
   about: Object.values(DOM_LABEL),
-  publisher: {
-    "@type": "LegalService",
-    name: "Lazarègue Avocats",
-    areaServed: { "@type": "Country", name: "France" },
-    founder: {
-      "@type": "Person",
-      name: "Alexandre Lazarègue",
-      jobTitle: "Avocat au barreau de Paris",
-    },
-  },
+  publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
 };
 
 export default async function Page({

@@ -47,7 +47,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LegalService",
+      "@type": "Service",
       "@id": `${URL_BASE}${PATH}#service`,
       name: "Due diligence juridique des actifs technologiques",
       url: `${URL_BASE}${PATH}`,

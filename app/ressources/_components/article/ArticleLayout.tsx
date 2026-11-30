@@ -140,12 +140,7 @@ export default function ArticleLayout({
         author: parCabinet
           ? { "@type": "Organization", name: CABINET, url: `${URL_BASE}/` }
           : { "@type": "Person", name: a.auteur, jobTitle: ROLE, url: `${URL_BASE}/le-cabinet` },
-        publisher: {
-          "@type": "LegalService",
-          name: "Lazarègue Avocats",
-          url: `${URL_BASE}/`,
-          logo: { "@type": "ImageObject", url: `${URL_BASE}/icon.png` },
-        },
+        publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
       },
       {
         "@type": "BreadcrumbList",

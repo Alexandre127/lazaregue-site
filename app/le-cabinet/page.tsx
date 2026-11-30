@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import styles from "./le-cabinet.module.css";
-import { CABINET } from "./data/liens";
 import { MEMBRES, AMIR_BARREAU } from "@/lib/equipe";
 import { ApercuPortail } from "@/components/portail/apercu-portail";
 import {
@@ -84,33 +83,14 @@ const AVOCATS_LD = [
   },
 ];
 
+/*
+ * Les trois avocats en `Person`, rattachés au cabinet par son `@id` (#cabinet,
+ * déclaré une seule fois dans le layout racine). La fiche d'identité du cabinet
+ * (LegalService) n'est plus répétée ici pour éviter tout doublon de l'entité.
+ */
 const JSON_LD = {
   "@context": "https://schema.org",
-  "@type": "LegalService",
-  "@id": CABINET_ID,
-  name: "Lazarègue Avocats",
-  url: "https://lazaregue-avocats.fr/",
-  telephone: CABINET.telephone,
-  email: CABINET.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "18 rue de Tilsitt",
-    postalCode: "75017",
-    addressLocality: "Paris",
-    addressCountry: "FR",
-  },
-  areaServed: { "@type": "Country", name: "France" },
-  knowsAbout: [
-    "Droit du numérique",
-    "Contentieux informatique",
-    "Cybersécurité",
-    "RGPD",
-    "Intelligence artificielle",
-    "Contrats IT",
-    "Cybercriminalité",
-    "M&A technologique",
-  ],
-  employee: AVOCATS_LD.map((a) => ({
+  "@graph": AVOCATS_LD.map((a) => ({
     "@type": "Person",
     "@id": `https://lazaregue-avocats.fr/le-cabinet/${a.slug}/#personne`,
     url: `https://lazaregue-avocats.fr/le-cabinet/${a.slug}/`,

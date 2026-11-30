@@ -27,7 +27,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LegalService",
+      "@type": "Service",
       name: "Avocat IA & AI Act — Lazarègue Avocats",
       description:
         "Audit AI Act, registre des systèmes d'IA, charte IA, contrats fournisseurs, gouvernance et défense en cas de contrôle ou de contentieux.",

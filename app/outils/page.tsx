@@ -42,7 +42,7 @@ export default function Page() {
         inLanguage: "fr-FR",
         url: `${URL_BASE}/outils`,
         hasPart: liste.map((a) => ({ "@type": "WebPage", name: a.title, url: `${URL_BASE}${chemin(a.slug)}` })),
-        publisher: { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
+        publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
       },
       {
         "@type": "BreadcrumbList",

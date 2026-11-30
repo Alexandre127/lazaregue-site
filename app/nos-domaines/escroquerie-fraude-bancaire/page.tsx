@@ -26,7 +26,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LegalService",
+      "@type": "Service",
       "@id": `${URL_BASE}${PATH}#service`,
       name: "Avocat en fraude bancaire et escroquerie en ligne",
       url: `${URL_BASE}${PATH}`,

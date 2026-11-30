@@ -42,23 +42,9 @@ const BREADCRUMB_LD = {
     { "@type": "ListItem", position: 3, name: "Avocat RGPD", item: `${URL_BASE}${PATH}` },
   ],
 };
-const SERVICE_LD = {
-  "@context": "https://schema.org",
-  "@type": "LegalService",
-  name: "Lazarègue Avocats",
-  areaServed: "FR",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "18 rue de Tilsitt",
-    postalCode: "75017",
-    addressLocality: "Paris",
-    addressCountry: "FR",
-  },
-  telephone: "+33181706200",
-  url: `${URL_BASE}${PATH}`,
-  serviceType:
-    "Conformité RGPD, audit, contrats de sous-traitance, violations de données, procédures CNIL",
-};
+// Fiche d'identité du cabinet (LegalService) : portée une seule fois par le
+// layout racine. Cette page garde son fil d'Ariane et sa FAQ, sans redéclarer
+// l'entité cabinet (évite le doublon de LegalService).
 // FAQPage strictement limité aux cinq questions visibles, textes identiques.
 const FAQ_LD = {
   "@context": "https://schema.org",
@@ -130,7 +116,6 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_LD) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(SERVICE_LD) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_LD) }} />
 
       {/* Contenu essentiel visible sans JS : révèle les panneaux FAQ masqués. */}

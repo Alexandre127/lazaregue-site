@@ -26,7 +26,7 @@ export default function Page() {
         inLanguage: "fr-FR",
         url: `${URL_BASE}${chemin(SLUG)}`,
         dateModified: a.miseAJour,
-        publisher: { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
+        publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
       },
       {
         "@type": "BreadcrumbList",

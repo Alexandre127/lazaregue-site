@@ -55,7 +55,7 @@ const JSON_LD = {
       ],
     },
     {
-      "@type": "LegalService",
+      "@type": "Service",
       name: "Contestation des réclamations PicRights — Lazarègue Avocats",
       url: `${URL_BASE}${PATH}`,
       areaServed: { "@type": "Country", name: "France" },

@@ -57,7 +57,7 @@ const JSON_LD = {
       description:
         "Diagnostic probatoire de la sécurité des paiements, mise à jour des procédures de réclamation, revue des contrats avec les prestataires techniques, préparation au futur règlement et formation des équipes.",
       areaServed: "FR",
-      provider: { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
+      provider: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
     },
     {
       "@type": "BreadcrumbList",

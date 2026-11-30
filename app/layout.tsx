@@ -79,6 +79,41 @@ export const metadata: Metadata = {
   },
 };
 
+/**
+ * Fiche d'identité unique du cabinet (JSON-LD, site entier). Rendue ici dans le
+ * layout racine → présente sur toutes les pages, une seule fois. `@id` stable
+ * (#cabinet) : les autres balisages (auteurs, équipe) y renvoient par référence.
+ * `url` repris de SITE_URL pour coller à la forme canonique servie (sans www).
+ * Données figées sur demande ; ni note, ni avis, ni fourchette de prix.
+ */
+const CABINET_LD = {
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "@id": "https://lazaregue-avocats.fr/#cabinet",
+  name: "Lazarègue Avocats",
+  url: SITE_URL,
+  telephone: "+33181706200",
+  email: "contact@lazaregue-avocats.fr",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "18 rue de Tilsitt",
+    postalCode: "75017",
+    addressLocality: "Paris",
+    addressCountry: "FR",
+  },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    opens: "09:00",
+    closes: "19:00",
+  },
+  foundingDate: "2016-11",
+  areaServed: { "@type": "Country", name: "France" },
+  sameAs: ["https://www.linkedin.com/in/alexandre-lazar%C3%A8gue"],
+  logo: `${SITE_URL}/signature/logo-lazaregue-avocats.jpg`,
+  image: `${SITE_URL}/signature/logo-lazaregue-avocats.jpg`,
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -87,6 +122,10 @@ export default function RootLayout({
   return (
     <html lang="fr" className={fontVariables}>
       <body className="min-h-screen bg-navy antialiased text-wh">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(CABINET_LD) }}
+        />
         {/* Habillage et mesure retirés sur les pages de pièces /v/<jeton> */}
         <HorsPieces>
           <ConsentAnalytics />

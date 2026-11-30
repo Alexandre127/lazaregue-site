@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
 };
 
-const CABINET = { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` };
+const CABINET = { "@id": "https://lazaregue-avocats.fr/#cabinet" };
 
 const JSON_LD = {
   "@context": "https://schema.org",

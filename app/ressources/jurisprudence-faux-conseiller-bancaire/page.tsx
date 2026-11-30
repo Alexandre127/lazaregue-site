@@ -46,7 +46,7 @@ const JSON_LD = {
       mainEntityOfPage: `${URL_BASE}${PATH}`,
       dateModified: "2026-10-02",
       about: { "@type": "Thing", name: "Fraude bancaire et faux conseiller bancaire" },
-      publisher: { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
+      publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
     },
     {
       "@type": "BreadcrumbList",

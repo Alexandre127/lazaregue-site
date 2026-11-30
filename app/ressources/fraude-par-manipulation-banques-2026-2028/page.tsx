@@ -49,7 +49,7 @@ const JSON_LD = {
         jobTitle: "Avocat au barreau de Paris",
         url: `${URL_BASE}/le-cabinet`,
       },
-      publisher: { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
+      publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
     },
     {
       "@type": "BreadcrumbList",

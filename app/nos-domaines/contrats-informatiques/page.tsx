@@ -53,7 +53,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LegalService",
+      "@type": "Service",
       name: "Avocat en contrats informatiques et projets IT — Lazarègue Avocats",
       description:
         "Audit, rédaction et négociation de contrats IT, SaaS, cloud et infogérance : clause de sauvegarde, réversibilité, SLA, limitation de responsabilité, interdépendance des contrats.",

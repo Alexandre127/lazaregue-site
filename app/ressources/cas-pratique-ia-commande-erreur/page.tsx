@@ -65,7 +65,7 @@ export default function Page() {
         mainEntityOfPage: `${URL_BASE}${chemin(SLUG)}`,
         image: `${URL_BASE}/ressources/og/${SLUG}`,
         author: { "@type": "Person", name: a.auteur, jobTitle: "Avocat au Barreau de Paris", url: `${URL_BASE}/le-cabinet` },
-        publisher: { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
+        publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
       },
       {
         "@type": "BreadcrumbList",

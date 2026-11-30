@@ -20,7 +20,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LegalService",
+      "@type": "Service",
       name: "Avocat en cybersécurité — Lazarègue Avocats",
       description:
         "Obligations de sécurité, contrats informatiques, gestion juridique d'incident, notifications, NIS 2 et contentieux. Intervention avec un expert en cybersécurité.",

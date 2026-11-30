@@ -28,6 +28,8 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: [IMAGE], title: TITLE, description: DESCRIPTION },
 };
 
+// Fil d'Ariane seul : la fiche d'identité du cabinet (LegalService) est portée
+// une seule fois par le layout racine, plus redéclarée ici (évite le doublon).
 const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
@@ -38,15 +40,6 @@ const JSON_LD = {
         { "@type": "ListItem", position: 2, name: "Accompagnement", item: `${URL_BASE}${PATH}` },
         { "@type": "ListItem", position: 3, name: "Direction juridique externalisée", item: `${URL_BASE}${PATH}` },
       ],
-    },
-    {
-      "@type": "LegalService",
-      name: "Lazarègue Avocats",
-      url: `${URL_BASE}/`,
-      telephone: "+33181706200",
-      email: "contact@lazaregue-avocats.fr",
-      address: { "@type": "PostalAddress", streetAddress: "18 rue de Tilsitt", postalCode: "75017", addressLocality: "Paris", addressCountry: "FR" },
-      areaServed: { "@type": "Country", name: "France" },
     },
   ],
 };

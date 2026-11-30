@@ -51,7 +51,7 @@ const JSON_LD = {
         name: "Alexandre Lazarègue",
         jobTitle: "Avocat au barreau de Paris",
       },
-      publisher: { "@type": "LegalService", name: "Lazarègue Avocats" },
+      publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
       about: ARTICLE.domain,
     },
     {

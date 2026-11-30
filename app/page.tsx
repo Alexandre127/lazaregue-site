@@ -42,40 +42,21 @@ const EQUIPE = [
 
 const CABINET_ID = "https://lazaregue-avocats.fr/#cabinet";
 
-/** Fiche d'identité du cabinet — c'est elle qui relie le site à la fiche Google. */
+/**
+ * Balisage de l'équipe (Person) rattaché au cabinet par son `@id` (#cabinet),
+ * déclaré une seule fois dans le layout racine. La fiche d'identité du cabinet
+ * (LegalService) n'est plus répétée ici : elle est portée par le layout.
+ */
 const JSON_LD = {
   "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "LegalService",
-      "@id": CABINET_ID,
-      name: "Lazarègue Avocats",
-      description: DESCRIPTION,
-      url: "https://lazaregue-avocats.fr",
-      telephone: "+33181706200",
-      email: "contact@lazaregue-avocats.fr",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "18 rue de Tilsitt",
-        addressLocality: "Paris",
-        postalCode: "75017",
-        addressCountry: "FR",
-      },
-      geo: { "@type": "GeoCoordinates", latitude: "48.8738", longitude: "2.2950" },
-      openingHours: "Mo-Fr 09:00-19:00",
-      priceRange: "€€",
-      areaServed: { "@type": "Country", name: "France" },
-      foundingDate: "2016",
-    },
-    ...EQUIPE.map((m) => ({
-      "@type": "Person",
-      name: m.nom,
-      jobTitle: m.intitule,
-      description: m.domaine,
-      worksFor: { "@id": CABINET_ID },
-      url: "https://lazaregue-avocats.fr/le-cabinet",
-    })),
-  ],
+  "@graph": EQUIPE.map((m) => ({
+    "@type": "Person",
+    name: m.nom,
+    jobTitle: m.intitule,
+    description: m.domaine,
+    worksFor: { "@id": CABINET_ID },
+    url: "https://lazaregue-avocats.fr/le-cabinet",
+  })),
 };
 
 export default function Home() {

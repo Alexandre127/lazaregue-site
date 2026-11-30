@@ -21,32 +21,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: [{ url: "/og/contact", alt: "Échanger avec un avocat — Lazarègue Avocats" }], title: TITLE, description: DESCRIPTION },
 };
 
-const JSON_LD = {
-  "@context": "https://schema.org",
-  "@type": "LegalService",
-  name: "Lazarègue Avocats",
-  description:
-    "Cabinet d'avocats spécialisé en droit du numérique pour PME et ETI. Litige numérique, conformité RGPD, fraude informatique.",
-  url: "https://lazaregue-avocats.fr/contact",
-  telephone: "+33181706200",
-  email: "contact@lazaregue-avocats.fr",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "18 rue de Tilsitt",
-    addressLocality: "Paris",
-    postalCode: "75017",
-    addressCountry: "FR",
-  },
-  geo: { "@type": "GeoCoordinates", latitude: "48.8738", longitude: "2.2950" },
-  openingHours: "Mo-Fr 09:00-19:00",
-  priceRange: "€€",
-  areaServed: { "@type": "Country", name: "France" },
-};
+// Fiche d'identité du cabinet (LegalService) : portée une seule fois par le
+// layout racine. Plus de balisage cabinet propre à cette page (évite le doublon).
 
 export default function Page() {
   return (
     <main id="contenu" className={styles.page}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
       <ContactBody />
     </main>
   );

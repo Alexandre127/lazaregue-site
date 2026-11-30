@@ -46,7 +46,7 @@ const JSON_LD = {
       mainEntityOfPage: `${URL_BASE}${PATH}`,
       image: `${URL_BASE}${OG}`,
       author: { "@type": "Organization", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
-      publisher: { "@type": "LegalService", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
+      publisher: { "@id": "https://lazaregue-avocats.fr/#cabinet" },
     },
     {
       "@type": "BreadcrumbList",
