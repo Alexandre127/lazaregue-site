@@ -17,18 +17,23 @@ import styles from "./piece.module.css";
  * la page n'appartient pas à l'arborescence du site et n'affiche que la
  * légende de la pièce.
  *
- * Fichier : remultiplexage MP4 (H.264 High, 426×240, sans piste audio) du
- * fichier d'origine, SANS réencodage — flux vidéo identique au paquet près
- * (SHA-256 des paquets c0549c31…afb8d6, identique pour l'original .mov et le
- * .mp4 publié). « faststart » placé pour une lecture immédiate en streaming.
+ * Fichier : remultiplexage MP4 « faststart » du fichier d'origine (déjà en
+ * MP4 : vidéo H.264 Main 640×352, 30 i/s ; audio AAC-LC stéréo 44,1 kHz),
+ * SANS réencodage — flux copiés tels quels, piste audio conservée. Empreinte
+ * SHA-256 des paquets identique pour l'original et le fichier publié :
+ *   vidéo 734ad742…a7dad
+ *   audio af210b7c…05d3a
+ * (métadonnées de conteneur retirées, « faststart » placé pour une lecture
+ * immédiate en streaming). Date de la vidéo — 3 mai 2022 — établie par le
+ * bordereau de pièces et les conclusions (pièce n° 10).
  */
 
-const VIDEO = "/v/phu46y3u2k.mp4";
-const AFFICHE = "/v/phu46y3u2k.jpg";
+const VIDEO = "/v/0ac0g1xkb3.mp4";
+const AFFICHE = "/v/0ac0g1xkb3.jpg";
 
 export const metadata: Metadata = {
-  title: "Quai du Louvre — 21 avril 2025",
-  description: "Vidéo — Quai du Louvre — 21 avril 2025 — 29 secondes.",
+  title: "Vidéo promotionnelle — 3 mai 2022",
+  description: "Vidéo — 3 mai 2022 — 1 min 58 s.",
   robots: {
     index: false,
     follow: false,
@@ -44,20 +49,20 @@ export default function Page() {
   return (
     <main id="contenu" className={styles.page}>
       <div className={styles.cadre}>
-        <h1 className={styles.titre}>Quai du Louvre — 21 avril 2025 — 29 secondes</h1>
+        <h1 className={styles.titre}>Vidéo promotionnelle — 3 mai 2022 — 1 min 58 s</h1>
         <video
           className={styles.lecteur}
           controls
           playsInline
           preload="metadata"
           poster={AFFICHE}
-          width={426}
-          height={240}
+          width={640}
+          height={352}
         >
           <source src={VIDEO} type="video/mp4" />
           <a href={VIDEO}>Ouvrir la vidéo</a>
         </video>
-        <p className={styles.note}>Cette vidéo illustre les lieux à une autre date que celle des faits.</p>
+        <p className={styles.note}>Pièce reproduite sans réencodage : l&apos;image et le son sont identiques au fichier d&apos;origine.</p>
       </div>
     </main>
   );
