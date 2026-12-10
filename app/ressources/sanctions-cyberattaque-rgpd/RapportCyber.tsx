@@ -10,6 +10,7 @@ import styles from "./rapport.module.css";
  */
 
 const PDF = "/documents/rapport-apres-la-cyberattaque-la-sanction.pdf";
+const SYNTHESE = "/documents/synthese-apres-la-cyberattaque-la-sanction.pdf";
 const XLSX = "/documents/liste-decisions-cyberattaques-sanctionnees.xlsx";
 const RGPD = "/nos-domaines/rgpd-donnees-personnelles";
 const CYBER = "/nos-domaines/cybersecurite";
@@ -90,12 +91,13 @@ export default function RapportCyber() {
             <p className={`${styles.label} ${styles.labelDark}`}>ressources · rapport · novembre 2026</p>
             <h1 className={styles.h1}>Après la cyberattaque, la sanction</h1>
             <p className={styles.heroLead}>
-              Une entreprise piratée est-elle seulement une victime ? 139 décisions rendues dans 20 pays
-              européens répondent, et elles ne répondent pas partout de la même façon.
+              139 décisions rendues dans 20 pays européens : comment les entreprises et les administrations
+              piratées sont contrôlées, puis sanctionnées
             </p>
+            <p className={styles.majDate}>Mis à jour le 10 décembre 2026</p>
             <div className={styles.heroActions}>
               <DownloadLink href={PDF} fichier="pdf" composant="rapport_hero" className="btn btn-primary">
-                Télécharger le rapport (PDF, 60 pages)
+                Télécharger le rapport (PDF, 75 pages)
               </DownloadLink>
               <a href="#constats" className={styles.heroLink}>
                 Lire les constats
@@ -159,7 +161,7 @@ export default function RapportCyber() {
         <div className={styles.inner}>
           <div className={styles.sectionHead}>
             <p className={styles.label}>repère</p>
-            <h2 className={styles.h2}>Comment une victime devient un organisme sanctionné</h2>
+            <h2 className={styles.h2}>Comment une entreprise piratée devient un organisme sanctionné</h2>
           </div>
           <div className={styles.steps}>
             <div className={styles.step}>
@@ -310,6 +312,37 @@ export default function RapportCyber() {
         </div>
       </section>
 
+      {/* Mise à jour du 10 décembre 2026 : DGFiP */}
+      <section id="maj-dgfip" className={styles.sec}>
+        <div className={styles.inner}>
+          <div className={styles.sectionHead}>
+            <p className={styles.label}>mise à jour</p>
+            <h2 className={styles.h2}>
+              Mise à jour du 10 décembre 2026 : la DGFiP mise en demeure, sans amende
+            </h2>
+          </div>
+          <div className={styles.majTexte}>
+            <p>
+              Le 26 novembre 2026, la CNIL a mis en demeure le ministère de l’action et des comptes publics
+              après deux fuites de données de la Direction générale des finances publiques. Elles touchent
+              604 000 contribuables et 432 000 titulaires de droits cadastraux.
+            </p>
+            <p>
+              Les défauts relevés sont ceux que les autorités sanctionnent dans les 139 décisions étudiées :
+              une messagerie accessible à distance avec un simple mot de passe, 82 requêtes par minute pendant
+              douze jours sans alerte, des agents qui accèdent aux dossiers de toute la France, aucune donnée
+              purgée depuis 2016.
+            </p>
+            <p>
+              Il n’y a pourtant pas d’amende. La loi Informatique et Libertés l’écarte lorsque le traitement est
+              mis en œuvre par l’État. Pour des défauts comparables, France Travail a été sanctionné de 5 M€, et
+              Free et Free Mobile de 42 M€.
+            </p>
+            <p>Cette décision n’est pas une sanction : elle n’est pas comptée dans les 139 décisions.</p>
+          </div>
+        </div>
+      </section>
+
       {/* La méthode (off) */}
       <section id="methode" className={`${styles.methode} ${styles.off}`}>
         <div className={styles.inner}>
@@ -340,13 +373,16 @@ export default function RapportCyber() {
         <div className={styles.inner}>
           <div className={styles.dlCol}>
             <p className={`${styles.label} ${styles.labelDark}`}>le rapport complet</p>
-            <h2 className={styles.h2}>60 pages, la liste des 139 décisions en annexe</h2>
+            <h2 className={styles.h2}>75 pages, la liste des 139 décisions en annexe</h2>
             <div className={styles.dlBtns}>
-              <DownloadLink href={PDF} fichier="pdf" composant="rapport_bloc" className="btn btn-primary">
-                Télécharger le rapport (PDF)
+              <DownloadLink href={SYNTHESE} fichier="synthese" composant="rapport_bloc" className="btn btn-primary">
+                Télécharger la synthèse (PDF, 4 pages)
+              </DownloadLink>
+              <DownloadLink href={PDF} fichier="pdf" composant="rapport_bloc" className={`btn ${styles.btnLigneBlanc}`}>
+                Télécharger le rapport complet (PDF, 75 pages)
               </DownloadLink>
               <DownloadLink href={XLSX} fichier="xlsx" composant="rapport_bloc" className={`btn ${styles.btnLigneBlanc}`}>
-                Télécharger la liste des décisions (Excel)
+                Télécharger la liste des 139 décisions (Excel)
               </DownloadLink>
             </div>
             <p className={styles.dlContact}>

@@ -101,6 +101,23 @@
   max-width: 620px;
   color: var(--off);
 }
+.majDate {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted-on-dark);
+}
+.majTexte {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 760px;
+}
+.majTexte p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
 .heroActions {
   display: flex;
   flex-wrap: wrap;

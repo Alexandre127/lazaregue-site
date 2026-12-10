@@ -109,7 +109,7 @@ export const ARTICLES: Article[] = [
     etiquette: "Rapport",
     chapo:
       "Une entreprise piratée est-elle seulement une victime ? 139 décisions rendues dans 20 pays européens répondent, et elles ne répondent pas partout de la même façon.",
-    miseAJour: "2026-11-26",
+    miseAJour: "2026-12-10",
     publieLe: "2026-11-26",
     auteur: "Lazarègue Avocats",
     essentiel: [],

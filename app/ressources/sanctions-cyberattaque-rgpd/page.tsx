@@ -42,7 +42,7 @@ const JSON_LD = {
       description: DESCRIPTION,
       inLanguage: "fr-FR",
       datePublished: "2026-11-26",
-      dateModified: "2026-11-26",
+      dateModified: "2026-12-10",
       mainEntityOfPage: `${URL_BASE}${PATH}`,
       image: `${URL_BASE}${OG}`,
       author: { "@type": "Organization", name: "Lazarègue Avocats", url: `${URL_BASE}/` },
