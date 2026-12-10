@@ -108,7 +108,7 @@ export const ARTICLES: Article[] = [
     domaine: "rgpd",
     etiquette: "Rapport",
     chapo:
-      "Une entreprise piratée est-elle seulement une victime ? 139 décisions rendues dans 20 pays européens répondent, et elles ne répondent pas partout de la même façon.",
+      "139 décisions rendues dans 20 pays européens : comment les entreprises et les administrations piratées sont contrôlées, puis sanctionnées.",
     miseAJour: "2026-12-10",
     publieLe: "2026-11-26",
     auteur: "Lazarègue Avocats",

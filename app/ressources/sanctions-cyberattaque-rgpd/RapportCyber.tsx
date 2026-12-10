@@ -96,8 +96,8 @@ export default function RapportCyber() {
             </p>
             <p className={styles.majDate}>Mis à jour le 10 décembre 2026</p>
             <div className={styles.heroActions}>
-              <DownloadLink href={PDF} fichier="pdf" composant="rapport_hero" className="btn btn-primary">
-                Télécharger le rapport (PDF, 75 pages)
+              <DownloadLink href={SYNTHESE} fichier="synthese" composant="rapport_hero" className="btn btn-primary">
+                Télécharger la synthèse (PDF, 4 pages)
               </DownloadLink>
               <a href="#constats" className={styles.heroLink}>
                 Lire les constats
