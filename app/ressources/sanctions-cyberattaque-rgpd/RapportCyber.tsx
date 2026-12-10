@@ -99,6 +99,9 @@ export default function RapportCyber() {
               <DownloadLink href={SYNTHESE} fichier="synthese" composant="rapport_hero" className="btn btn-primary">
                 Télécharger la synthèse (PDF, 4 pages)
               </DownloadLink>
+              <DownloadLink href={PDF} fichier="pdf" composant="rapport_hero" className={`btn ${styles.btnLigneBlanc}`}>
+                Rapport complet (PDF, 75 pages)
+              </DownloadLink>
               <a href="#constats" className={styles.heroLink}>
                 Lire les constats
               </a>
